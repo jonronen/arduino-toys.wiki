@@ -1,0 +1,1 @@
+![schematics](https://raw.github.com/jonronen/arduino-toys/master/schematics/schematics.png)
