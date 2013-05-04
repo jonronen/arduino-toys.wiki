@@ -35,6 +35,6 @@ If everything goes well, the Arduino sets some LEDs and programs the chip for a 
 Place the chip back into the _toys_ board.
 
 ### Step Three - Compiling the Sounds and the Game Code
-See [[SD Card]] for more information on how to prepare the SD card and upload your sounds and games to it.
+See [[SD card]] for more information on how to prepare the SD card and upload your sounds and games to it.
 
 Once you have an SD Card ready, just plug it into the board, and you're ready to go!
