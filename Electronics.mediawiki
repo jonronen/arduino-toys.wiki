@@ -9,7 +9,7 @@ The electronics of the project consist of:
 * Resistors and capacitors
 
 The first board I built for this project can be seen here (TODO).
-Later on, I designed a proof-of-concept PCB with PTH components that can be seen here (TODO). You may order it from Osh Park [here](http://www.oshpark.com/shared_projects/MHClMdmB)
+Later on, I designed a proof-of-concept PCB with PTH components that can be seen here (TODO). You may order it from Osh Park [here|http://www.oshpark.com/shared_projects/MHClMdmB].
 An SMT version is also available and can be seen here (TODO) and ordered [here](http://www.oshpark.com/shared_projects/w6LXeyTf).
 
 ## Technical Information
