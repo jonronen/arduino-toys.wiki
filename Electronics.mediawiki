@@ -5,7 +5,7 @@ The electronics of the project consist of:
 * 6V power supply (e.g. four AA batteries)
 * Five (or less) LEDs
 * Five (or less) push buttons
-* 16MHz crystal
+* 8MHz crystal
 * Resistors and capacitors
 
 The first board I built for this project can be seen [here].
