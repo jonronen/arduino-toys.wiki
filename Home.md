@@ -1,7 +1,7 @@
 # Arduino Toys Home Page
 
 ## What is it About?
-This project is a platform for AVR-based children's toys. It provides a platform for games that have up to five buttons, up to five LEDs, and up to 256 pre-recorded 8-bit sounds played at 30KHz.
+This project is a platform for AVR-based children's toys. It provides a platform for games that have up to five buttons, up to five LEDs, and up to 256 pre-recorded 8-bit sounds played at 16KHz.
 
 ## What Can I do With It?
 Games like Simon [http://en.wikipedia.org/wiki/Simon_(game)] can be implemented using this platform. Other games like speed games and translation games can be implemented as well. Any simple game that involves basic sounds, buttons, and LEDs can be implemented. See some code samples on the main branch for a few examples.
