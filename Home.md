@@ -10,4 +10,4 @@ Games like Simon [http://en.wikipedia.org/wiki/Simon_(game)] can be implemented 
 Building this project includes the following:
 * Building the code and uploading it to an ATMega328 (or similar, with some porting) - see [[software]]
 * Building the electronics: the board, the chip, and some other parts - see [[electronics]]
-* Preparing a Micro SD card with sounds and some assembled proprietary code for the game of your choice - see [[SD card|sd_card]]
+* Preparing a Micro SD card with sounds and some assembled proprietary code for the game of your choice - see [[SD card|sd-card]]
