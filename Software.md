@@ -11,6 +11,9 @@ The following tools are needed for building the software of this project:
 ## Build Steps
 
 ### Step One - Compiling the Code
+Make sure you have arduino installed:
+'sudo apt get install arduino'
+
 Compile the code using an AVR compiler (e.g. avr-gcc). On Linux you can use the makefile - just type
 `make`
 
